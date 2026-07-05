@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Hamid Fazal's Psychiatry Case Scenario Series - Bipolar Disorder Case Study</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #0b111e;
+            --bg-card: #151f32;
+            --bg-input: #1e2d4a;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --teal: #14b8a6;
+            --teal-hover: #0d9488;
+            --teal-alpha: rgba(20, 184, 166, 0.15);
+            --gold: #eab308;
+            --gold-alpha: rgba(234, 179, 8, 0.1);
+            --red: #ef4444;
+            --red-alpha: rgba(239, 68, 68, 0.15);
+            --border: #243552;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+
+        h1, h2, h3, h4, .series-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+        }
+
+        .narrative-voice {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            color: #cbd5e1;
+            border-left: 3px solid var(--teal);
+            padding-left: 1rem;
+            margin: 1.5rem 0;
+            font-size: 1.05rem;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        /* Hero & Header Section */
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            border-bottom: 1px solid var(--border);
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .series-tag {
+            background-color: var(--teal-alpha);
+            color: var(--teal);
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: inline-block;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(20, 184, 166, 0.3);
+        }
+
+        .series-title {
+            font-size: 2.25rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .series-tagline {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            font-weight: 400;
+        }
+
+        .case-main-title {
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-top: 1rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1.5rem;
+        }
+
+        /* Author Profile Card */
+        .author-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 2rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (min-width: 768px) {
+            .author-card {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .author-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--teal);
+            flex-shrink: 0;
+            margin: 0 auto;
+        }
+
+        .author-info {
+            flex-grow: 1;
+        }
+
+        .author-name {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 0.25rem;
+            text-align: center;
+            @media (min-width: 768px) { text-align: left; }
+        }
+
+        .author-credentials {
+            font-size: 0.95rem;
+            color: var(--teal);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            text-align: center;
+            @media (min-width: 768px) { text-align: left; }
+        }
+
+        .author-bio {
+            font-size: 0.95rem;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            justify-content: center;
+            @media (min-width: 768px) { justify-content: flex-start; }
+        }
+
+        .badge {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            color: #e2e8f0;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .author-quote {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            color: var(--gold);
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border);
+            padding-top: 0.75rem;
+        }
+
+        /* Layout Architecture */
+        .case-section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        /* Case Header Metadata */
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .meta-item {
+            background-color: var(--bg-main);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .meta-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .meta-val {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .tier-badge {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        /* Data Presentations (Tables) */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 1.25rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: #0f172a;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 0.75rem 1rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        td {
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border);
+            background-color: var(--bg-card);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .flag-abnormal {
+            background-color: var(--red-alpha);
+            color: #f87171;
+            font-weight: 600;
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .flag-positive {
+            background-color: var(--gold-alpha);
+            color: #fbbf24;
+            font-weight: 600;
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            border: 1px solid rgba(234, 179, 8, 0.3);
+        }
+
+        /* Interactive Disclosures (Differential Diagnosis) */
+        .diff-container {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        details {
+            background-color: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        details[open] {
+            border-color: var(--teal);
+            box-shadow: 0 0 10px rgba(20, 184, 166, 0.1);
+        }
+
+        summary {
+            padding: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            color: #ffffff;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '➔';
+            font-size: 0.85rem;
+            color: var(--teal);
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(90deg);
+        }
+
+        .details-content {
+            padding: 1rem;
+            border-top: 1px solid var(--border);
+            background-color: rgba(21, 31, 50, 0.5);
+        }
+
+        /* Decision Components */
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin: 1.25rem 0;
+        }
+
+        .option-item {
+            background-color: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            transition: all 0.2s ease;
+        }
+
+        .option-item:hover {
+            border-color: var(--teal);
+            background-color: rgba(20, 184, 166, 0.02);
+        }
+
+        .option-item input[type="checkbox"],
+        .option-item input[type="radio"] {
+            margin-top: 0.25rem;
+            accent-color: var(--teal);
+            width: 1.1rem;
+            height: 1.1rem;
+        }
+
+        .btn-submit {
+            background-color: var(--teal);
+            color: #ffffff;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--teal-hover);
+        }
+
+        .reveal-box {
+            margin-top: 1.5rem;
+            padding: 1.25rem;
+            background-color: #0f172a;
+            border-left: 4px solid var(--gold);
+            border-radius: 0 8px 8px 0;
+            display: none;
+        }
+
+        /* Flowchart/Card Sequence Component */
+        .flowchart-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .flowchart-container {
+                flex-direction: row;
+            }
+        }
+
+        .flow-card {
+            flex: 1;
+            background-color: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            position: relative;
+        }
+
+        .flow-card-header {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--teal);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Quiz Styling */
+        .quiz-question {
+            background-color: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .quiz-text {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .quiz-choices {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .choice-btn {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+        }
+
+        .choice-btn:hover {
+            border-color: var(--teal);
+            background-color: var(--bg-input);
+        }
+
+        .choice-btn.correct {
+            border-color: #22c55e !important;
+            background-color: rgba(34, 197, 94, 0.15) !important;
+            color: #4ade80;
+        }
+
+        .choice-btn.incorrect {
+            border-color: var(--red) !important;
+            background-color: var(--red-alpha) !important;
+            color: #f87171;
+        }
+
+        .quiz-feedback {
+            margin-top: 1rem;
+            padding: 0.75rem 1rem;
+            background-color: #0f172a;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            display: none;
+            border-left: 3px solid var(--teal);
+        }
+
+        /* General Callout Boxes */
+        .callout-box {
+            background-color: var(--gold-alpha);
+            border-left: 4px solid var(--gold);
+            padding: 1.25rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.5rem 0;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 0.25rem;
+        }
+
+        /* References & Footer */
+        .ref-list {
+            padding-left: 1.25rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .ref-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            background-color: #090d16;
+            border-top: 1px solid var(--border);
+            padding: 2rem 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Series Identity Banner -->
+    <header>
+        <div class="series-tag">Psychiatry Case Scenario Series</div>
+        <h1 class="series-title">Dr. Hamid Fazal's Psychiatry Lectures</h1>
+        <p class="series-tagline">Understanding Psychiatry Through Clinical Reasoning, Evidence, and Compassionate Care</p>
+        <h2 class="case-main-title">Case Study: Complex Affective Dysregulation</h2>
+    </header>
+
+    <div class="container">
+        <!-- Author Profile Card -->
+        <div class="author-card">
+            <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" class="author-img">
+            <div class="author-info">
+                <h3 class="author-name">Dr. Hamid Fazal</h3>
+                <p class="author-credentials">MBBS, ECFMG Certified, PGD (Nutrition)</p>
+                <p class="author-bio">Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Psychiatry, Critical Care Medicine, Community Mental Health, Cognitive Aging and Dementia, Chronic Kidney Disease and Dialysis Care, Clinical Nutrition, and Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based practice, and compassionate patient-centered care.</p>
+                <div class="badge-container">
+                    <span class="badge">Psychiatry</span>
+                    <span class="badge">Community Mental Health</span>
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                </div>
+                <p class="author-quote">"Understanding psychiatry through clinical reasoning, evidence, and compassionate care."</p>
+            </div>
+        </div>
+
+        <!-- 1. Case Header Meta -->
+        <div class="case-section">
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <div class="meta-label">Patient Demographics</div>
+                    <div class="meta-val">34-Year-Old Female</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Clinical Setting</div>
+                    <div class="meta-val">Emergency Department</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Difficulty Tier</div>
+                    <div class="meta-val tier-badge">Intermediate (PGY-2-3)</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Est. Completion Time</div>
+                    <div class="meta-val">15 Minutes</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. History -->
+        <div class="case-section">
+            <h2 class="section-title">Clinical History</h2>
+            <p><strong>Chief Complaint:</strong> Brought in by police after disrupting a high-end car dealership, demanding to purchase a fleet of luxury sports cars without immediate proof of funds.</p>
+            
+            <div class="narrative-voice">
+                "When reviewing a psychiatric emergency presentation, always avoid the cognitive trap of assuming purely primitive or linear presentations. Look closely at the subtle historical variables—what appears as an over-simplistic manic presentation can mask metabolic destabilization or mixed features."
+            </div>
+
+            <p><strong>History of Present Illness (HPI):</strong><br>
+            The patient is a 34-year-old female who has displayed escalating behavior over the past 9 days. According to her family, she has completely discontinued sleeping, managing only 1-2 hours per night while remaining exceptionally energized. She has embarked on multiple ambitious financial business schemes, exhausting her family savings accounts. Her speech has become incredibly rapid, loud, and difficult to interrupt. She claims she has been uniquely chosen by a global venture capital firm to orchestrate a 'paradigm-shifting structural restructuring of global commerce.'</p>
+            
+            <p style="margin-top: 0.5rem;">Notably, her family mentions that approximately 3 weeks ago, she experienced a profound phase of fatigue, severe anhedonia, and felt 'immobilized by sadness' for which she visited a local urgent care clinic and was newly initiated on an unknown medication. **[Pertinent Positive]** Furthermore, she has occasionally complained of mild, generalized joint discomfort and a subtle rash over her cheeks during the past few months, which she attributed to a change in cosmetic products. **[Deliberate Red Herring]**</p>
+
+            <p style="margin-top: 1rem;"><strong>Past Medical History (PMH):</strong> Unremarkable except for mild seasonal allergies and generalized fatigue episodes. No established history of psychiatric admissions.</p>
+            <p><strong>Past Surgical History (PSH):</strong> Appendectomy at age 19.</p>
+            <p><strong>Home Medications:</strong> Unknown antidepressant pill initiated 3 weeks ago; occasional over-the-counter antihistamines.</p>
+            <p><strong>Allergies:</strong> NKDA.</p>
+            <p><strong>Family History:</strong> Maternal aunt carries a diagnosis of major depressive disorder; paternal grandfather died by suicide, though records are sparse regarding an official diagnosis.</p>
+            <p><strong>Social History:</strong> Works as a software interface designer. Lives with her partner. No reported history of tobacco use. Consumes alcohol socially (1-2 drinks/week). Admits to occasional cannabis use on weekends, but denies any recent consumption over the past month.</p>
+            <p><strong>Review of Systems (ROS):</strong> Positive for decreased need for sleep, unremitting racing thoughts, and mild, occasional arthralgias. Negative for fever, chills, night sweats, localized weakness, tremors, focal neurological changes, or changes in bowel habits.</p>
+        </div>
+
+        <!-- 3. Vitals -->
+        <div class="case-section">
+            <h2 class="section-title">Vital Signs</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Value</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Temperature</td>
+                            <td>37.1 °C (98.8 °F)</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Blood Pressure</td>
+                            <td>134/86 mmHg</td>
+                            <td>Mildly Elevated</td>
+                        </tr>
+                        <tr>
+                            <td>Heart Rate</td>
+                            <td>102 bpm</td>
+                            <td><span class="flag-positive">Mild Tachycardia</span></td>
+                        </tr>
+                        <tr>
+                            <td>Respiratory Rate</td>
+                            <td>18 breaths/min</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Oxygen Saturation</td>
+                            <td>99% on room air</td>
+                            <td>Normal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 4. Physical & Mental Status Exam -->
+        <div class="case-section">
+            <h2 class="section-title">Physical & Mental Status Examination</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>System</th>
+                            <th>Exam Findings</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>General</strong></td>
+                            <td>Hyperactive, restlessly pacing the evaluation room. Inappropriately dressed in multiple unmatching, brightly colored layers of clothing. Heavily applied makeup.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cardiovascular</strong></td>
+                            <td>Tachycardic, regular rhythm, normal S1/S2. No murmurs, rubs, or gallops. Peripheral pulses intact.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Neurological</strong></td>
+                            <td>Grossly intact cranial nerves II-XII. Normal muscle strength and symmetric deep tendon reflexes throughout. No signs of asterixis, acute rigidity, or resting tremors.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Skin/Musculoskeletal</strong></td>
+                            <td>Faint erythema across the nasal bridge and zygomatic arches, no distinct scaling or discoid lesions. Mild tenderness to palpation across bilateral metacarpophalangeal joints without active swelling or effusion.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Psychiatric (MSE)</strong></td>
+                            <td>
+                                <strong>Appearance/Behavior:</strong> Poor eye contact, heavily agitated when interrupted, intrusive.<br>
+                                <strong>Speech:</strong> Rapid, continuous, pressured speech. Intact articulation but hyper-vocal.<br>
+                                <strong>Mood:</strong> Self-reported as 'spectacularly enlightened.'<br>
+                                <strong>Affect:</strong> Expansive, volatile, labile; quickly shifting to irritability when redirected.<br>
+                                <strong>Thought Process:</strong> Flight of ideas, loose associations.<br>
+                                <strong>Thought Content:</strong> Grandiose delusions regarding global monetary influence; denies active suicidal/homicidal ideation. Denies auditory/visual hallucinations.<br>
+                                <strong>Cognition:</strong> Intact orientation to person, place, and time, though attention span is severely limited.<br>
+                                <strong>Insight/Judgment:</strong> Severely impaired.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 5. Initial Labs/Imaging -->
+        <div class="case-section">
+            <h2 class="section-title">Initial Laboratory Diagnostics</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Laboratory Study</th>
+                            <th>Patient Value</th>
+                            <th>Reference Range</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>White Blood Cell (WBC)</td>
+                            <td>8.4 x 10³/µL</td>
+                            <td>4.5 - 11.0 x 10³/µL</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Hemoglobin</td>
+                            <td>13.1 g/dL</td>
+                            <td>12.0 - 15.5 g/dL</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Platelets</td>
+                            <td>210 x 10³/µL</td>
+                            <td>150 - 450 x 10³/µL</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Serum Sodium</td>
+                            <td>139 mEq/L</td>
+                            <td>135 - 145 mEq/L</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Serum Potassium</td>
+                            <td>4.1 mEq/L</td>
+                            <td>3.5 - 5.0 mEq/L</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Serum Creatinine</td>
+                            <td>0.72 mg/dL</td>
+                            <td>0.50 - 1.10 mg/dL</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Thyroid Stimulating Hormone (TSH)</td>
+                            <td>1.85 mIU/L</td>
+                            <td>0.40 - 4.50 mIU/L</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Urine Drug Screen (UDS)</td>
+                            <td><span class="flag-positive">Negative</span></td>
+                            <td>Negative for all panels</td>
+                            <td>Normal (Excludes common tox)</td>
+                        </tr>
+                        <tr>
+                            <td>Serum Ethanol</td>
+                            <td>&lt; 10 mg/dL</td>
+                            <td>Negative</td>
+                            <td>Normal</td>
+                        </tr>
+                        <tr>
+                            <td>Urine Beta-hCG</td>
+                            <td>Negative</td>
+                            <td>Negative</td>
+                            <td>Not Pregnant</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 6. Interactive Differential Diagnosis -->
+        <div class="case-section">
+            <h2 class="section-title">Interactive Differential Diagnosis</h2>
+            <p style="margin-bottom: 1rem;">Analyze how the current data fits the competing diagnostic hypotheses. Expand each card to evaluate the clinical evidence weights.</p>
+            
+            <div class="diff-container">
+                <details>
+                    <summary>Substance-Induced Mood Disorder</summary>
+                    <div class="details-content">
+                        <p><strong>Supporting Evidence:</strong> Acute onset of extreme psychomotor agitation, hyper-vocalism, tachycardia, and severe grandiosity strongly mimic synthetic stimulant intoxication (e.g., amphetamines, cocaine, or synthetic cathinones).</p>
+                        <p><strong>Refuting Evidence:</strong> Comprehensive urine tox screening was completely negative. The continuous duration of 9 days exceeds typical kinetic clear times for common street stimulants without recurrent access in a secured or supervised setting.</p>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Bipolar I Disorder, Current Episode Manic (Antidepressant-Induced)</summary>
+                    <div class="details-content">
+                        <p><strong>Supporting Evidence:</strong> Meets full DSM-5-TR symptom criteria for a manic episode: grandiose delusions, minimal need for sleep, pressured speech, and flight of ideas causing marked functional impairment. The timeline matches initiation of an unknown antidepressant 3 weeks prior, which can precipitate switch or unmask underlying bipolar diathesis.</p>
+                        <p><strong>Refuting Evidence:</strong> None cleanly refutes this. However, the clinician must firmly establish whether the syndrome persists at a syndromal level beyond the physiological effects of the antidepressant substance to fulfill classic definitions, and carefully exclude systemic autoimmune mimics given her dermatological and arthralgia complaints.</p>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Systemic Lupus Erythematosus (SLE) Neuropsychiatric Syndrome</summary>
+                    <div class="details-content">
+                        <p><strong>Supporting Evidence:</strong> Stated history of facial skin changes, persistent joint aches, and a subtle malar-like erythema patterns noted on physical examination raise high suspicion for an underlying autoimmune systemic illness presenting with organic psychosis or mania.</p>
+                        <p><strong>Refuting Evidence:</strong> Normal complete blood counts (absence of cytopenias) and normal basic renal parameters weaken the likelihood of severe, multi-organ lupus flares, though it cannot be fully ruled out without serological autoantibody mapping.</p>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Hyperthyroidism / Thyrotoxicosis</summary>
+                    <div class="details-content">
+                        <p><strong>Supporting Evidence:</strong> Can confidently drive dramatic psychomotor acceleration, insomnia, weight anomalies, sinus tachycardia, and extreme behavioral activation.</p>
+                        <p><strong>Refuting Evidence:</strong> Completely ruled out by an entirely normal serum TSH level (1.85 mIU/L).</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- 7. Workup Decision Point -->
+        <div class="case-section">
+            <h2 class="section-title">Workup Decision Point</h2>
+            <p>As the supervising clinician, which investigative pathways would you order immediately to confirm the diagnosis and secure safety parameters?</p>
+            
+            <form id="workupForm">
+                <div class="options-list">
+                    <label class="option-item">
+                        <input type="checkbox" name="workupOpt" value="antidepressant">
+                        <div><strong>Identify home medication + order Serum Autoantibodies (ANA, anti-dsDNA):</strong> To clarify if the recent urgent care medication was an SSRI/SNRI and screen for systemic lupus erythematosus.</div>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="workupOpt" value="lumbar">
+                        <div><strong>Urgent Lumbar Puncture with CSF Analysis:</strong> To evaluate for infectious encephalitis or neurosyphilis as the primary driver of acute mania.</div>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="workupOpt" value="imaging">
+                        <div><strong>Non-Contrast Head CT or Brain MRI:</strong> To rule out an acute space-occupying intracranial mass or structural cerebrovascular insult.</div>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="workupOpt" value="lithium">
+                        <div><strong>Serum Lithium level + Baseline Renal/EKG screening:</strong> Anticipating definitive therapeutic mood stabilizer initiation.</div>
+                    </label>
+                </div>
+                <button type="button" class="btn-submit" onclick="revealWorkup()">Submit Selection & Review Rationale</button>
+            </form>
+
+            <div id="workupReveal" class="reveal-box">
+                <p><strong>Clinical Rationale & Yield:</strong></p>
+                <ul style="margin-left: 1.25rem; margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                    <li><strong style="color: var(--teal);">Appropriate / High Yield:</strong> Identifying the home medication is paramount. Re-contacting the urgent care clinic confirms the patient was prescribed <strong>Sertraline 50mg daily</strong> for what was misclassified as unipolar major depressive disorder. Autoantibody testing (ANA) is prudent given the joint and skin history, serving to rule out organic autoimmune etiologies.</li>
+                    <li><strong style="color: var(--gold);">Low Immediate Yield / Confounding:</strong> Lumbar puncture is overly invasive here. The patient is entirely afebrile, without signs of meningismus, altered sensorium, or fluctuating levels of consciousness that point to active infectious encephalitis.</li>
+                    <li><strong style="color: var(--teal);">Appropriate Baseline:</strong> Baseline renal markers and an EKG are vital before embarking on heavy medical mood stabilization (especially if utilizing lithium or atypical antipsychotics).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 8. Escalating Results -->
+        <div class="case-section">
+            <h2 class="section-title">Escalating Results</h2>
+            <p>Over the next 24 hours, the patient remains secured in the psychiatric observation unit. Your requested investigative results return:</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Diagnostic Test</th>
+                            <th>Result</th>
+                            <th>Clinical Significance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Home Medication Verification</td>
+                            <td>Sertraline 50 mg Oral Tablet</td>
+                            <td>Selective Serotonin Reuptake Inhibitor (SSRI)</td>
+                        </tr>
+                        <tr>
+                            <td>Antinuclear Antibody (ANA) Screen</td>
+                            <td>Negative (Titer &lt; 1:40)</td>
+                            <td>Rules out active systemic lupus erythematosus (SLE) variant</td>
+                        </tr>
+                        <tr>
+                            <td>12-Lead Electrocardiogram (EKG)</td>
+                            <td>Normal Sinus Rhythm, QTc 412 ms</td>
+                            <td>Safe for cardiac-prolonging neuroleptic or mood stabilization agents</td>
+                        </tr>
+                        <tr>
+                            <td>Serum Lithium Level</td>
+                            <td>0.0 mEq/L</td>
+                            <td>Confirms no pre-existing therapeutic exposure</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="narrative-voice">
+                "Note how the negative ANA elegantly strips away our primary red herring. The diagnostic picture sharpens cleanly around a pharmacologically unmasked or accelerated primary affective syndrome. This is the heart of clinical reasoning: parsing overlapping presentation signals."
+            </div>
+        </div>
+
+        <!-- 9. Final Diagnosis Reveal -->
+        <div class="case-section">
+            <h2 class="section-title">Final Diagnosis Reveal</h2>
+            <details>
+                <summary style="font-size: 1.2rem; color: var(--gold);">Click to Expand Final Clinical Diagnosis</summary>
+                <div class="details-content" style="background-color: var(--bg-main);">
+                    <h3 style="color: #ffffff; margin-bottom: 0.5rem;">Bipolar I Disorder, Current Episode Manic, Severe with Grandiose Delusional Features</h3>
+                    <p style="color: var(--teal); font-weight: 600; margin-bottom: 0.75rem;">DSM-5-TR Criteria Met via Antidepressant-Induced Emergence of Full Manic Syndrome</p>
+                    <p><strong>Clinical Reasoning Chain:</strong><br>
+                    The patient presented with a textbook severe manic syndrome characterized by grandiosity, absolute sleep loss, pressed speech, and spending sprees. The initial historical capture of a depressive phase 3 weeks prior, treated blindly with an SSRI (Sertraline), represents a classic psychiatric presentation. Up to 10-15% of patients with latent Bipolar disorder will experience an full-blown manic switch when exposed to monotherapy antidepressants without a co-prescribed anti-manic stabilizing agent.</p>
+                    <p style="margin-top: 0.5rem;">Crucially, per modern DSM-5-TR parameters, if a full manic syndrome emerges during antidepressant treatment and persists at a fully syndromal level beyond the physiological effects of that treatment, it constitutes sufficient evidence for a Bipolar I diagnosis. The negative toxicological screens and negative antinuclear antibody (ANA) results systematically neutralize substance-induced and systemic autoimmune (lupus cerebritis) etiologies, confirming a primary psychiatric condition.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- 10. Management Plan -->
+        <div class="case-section">
+            <h2 class="section-title">Comprehensive Management Plan</h2>
+            <p style="margin-bottom: 1rem;">Management must be structured systematically to stabilize immediate safety concerns before planning long-term maintenance profiles.</p>
+
+            <div class="callout-box">
+                <div class="callout-title">Clinical Severity Specification (DSM-5-TR)</div>
+                <p>The patient exhibits severe impairment of insight, active psychotic delusions (grandiose), and distinct financial vulnerability, necessitating **Involuntary Psychiatric Inpatient Admission** for safety protection.</p>
+            </div>
+
+            <!-- Flowchart Sequences -->
+            <div class="flowchart-container">
+                <div class="flow-card">
+                    <div class="flow-card-header">Phase 1: Immediate Safety</div>
+                    <p><strong>Discontinue Sertraline completely.</strong> Secure safe environment. Initiate high-affinity anti-manic neuroleptic coverage.</p>
+                </div>
+                <div class="flow-card">
+                    <div class="flow-card-header">Phase 2: Mood Stabilization</div>
+                    <p>Introduce maintenance controller therapy. Dual therapy preferred given severity and presence of delusional framework.</p>
+                </div>
+                <div class="flow-card">
+                    <div class="flow-card-header">Phase 3: Outpatient Pivot</div>
+                    <p>Continuous metabolic tracking, psychoeducation on early sleep disruption signals, and family therapy dynamics.</p>
+                </div>
+            </div>
+
+            <div class="diff-container" style="margin-top: 1.5rem;">
+                <details>
+                    <summary>1. Acute Pharmacotherapy Phase</summary>
+                    <div class="details-content">
+                        <ul>
+                            <li><strong>Immediate Cessation:</strong> Abruptly halt the offending agent (Sertraline 50mg).</li>
+                            <li><strong>Anti-manic Intervention:</strong> Initiate an atypical antipsychotic such as <strong>Olanzapine (5-10 mg oral/IM)</strong> or <strong>Aripiprazole (10-15 mg daily)</strong>. Antipsychotics provide rapid control of severe psychomotor agitation and grandiose delusions far quicker than traditional mood stabilizers.</li>
+                            <li><strong>Adjunctive Control:</strong> Short-term scheduled or PRN benzodiazepines (e.g., Lorazepam 1-2 mg every 4-6 hours) to urgently re-establish sleep architecture and reduce extreme psychomotor kinetic energy.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>2. Maintenance Mood Stabilization Selection</summary>
+                    <div class="details-content">
+                        <p><strong>First-Line Selection Strategy:</strong></p>
+                        <ul>
+                            <li><strong>Lithium Carbonate:</strong> Excellent utility for classic euphoric mania and proven anti-suicidal properties. Target therapeutic serum concentration range: **0.8 to 1.2 mEq/L** for acute stabilization, tapering to 0.6-1.0 mEq/L for long-term maintenance. Require periodic checking of BMP and TSH profiles.</li>
+                            <li><strong>Valproate (Divalproex Sodium):</strong> Highly effective alternative, especially for mixed presentations or highly irritable manic phases. Requires baseline Liver Function Tests (LFTs) and Complete Blood Count (platelets).</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>3. Special-Population & Long-term Considerations</summary>
+                    <div class="details-content">
+                        <p><strong>Special Caveats:</strong><br>
+                        Given her demographic profile (34-year-old female of childbearing potential), any usage of Valproate carries substantial teratogenic risks (neural tube defects). Comprehensive counseling regarding highly effective contraception is mandatory. If pregnancy is planned or highly likely in the mid-term future, careful titration of Lithium or atypical antipsychotics (Monotherapy Lurasidone/Aripiprazole) must be discussed.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- 11. Teaching Points -->
+        <div class="case-section">
+            <h2 class="section-title">Clinical Pearls & Teaching Points</h2>
+            <ul style="margin-left: 1.25rem; display: flex; flex-direction: column; gap: 0.85rem;">
+                <li><strong>The Antidepressant Switch Phenomenon:</strong> Initiating standard antidepressant monotherapy in an individual with undiagnosed or misdiagnosed Bipolar I Disorder can aggressively precipitate an acute shift into a manic state. Always carefully screen for subclinical historic hypomanic signals or deep family lineage markers of suicide or cyclothymia prior to prescribing SSRIs.</li>
+                <li><strong>Cognitive Error Catch (Premature Closure):</strong> The presence of joint aches and an facial rash represented a classical baiting red herring designed to anchor the clinician onto Systemic Lupus Erythematosus (lupus psychosis). While organic secondary etiologies must always be fully ruled out, do not allow physical anomalies to completely cloud cross-sectional behavioral patterns once serologies return benign.</li>
+                <li><strong>Therapeutic Timing Nuance:</strong> Lithium and Valproate possess a relatively slow clinical latency onset, typically taking 5 to 7 days to exert robust anti-manic benefits. In contrast, atypical antipsychotics (neuroleptics) provide instant sedation, behavioral containment, and anti-delusional mitigation within hours, making them indispensable components of acute phase containment.</li>
+                <li><strong>DSM-5-TR Classification Reality:</strong> A manic episode triggered by antidepressant therapy counts as a structural Bipolar I diagnosis *only* if the cluster of symptoms persists at a fully operational syndromal level far beyond the immediate pharmacological clearance timeline of the drug.</li>
+            </ul>
+        </div>
+
+        <!-- 12. Self-Assessment Quiz -->
+        <div class="case-section">
+            <h2 class="section-title">Self-Assessment Quiz</h2>
+            <p style="margin-bottom: 1.25rem;">Test your retention and clinical execution based on Dr. Fazal's lecture module:</p>
+
+            <!-- Question 1 -->
+            <div class="quiz-question">
+                <div class="quiz-text">1. Which of the following historical findings in this patient represents the strongest clinical contraindication to long-term maintenance therapy with Divalproex Sodium (Valproate)?</div>
+                <div class="quiz-choices">
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 1)">A) Her current tachycardic heart rate profile of 102 bpm.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 1)">B) Concurrent incidental usage of systemic over-the-counter antihistamines.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, true, 1)">C) Her demographic status as a female of childbearing potential without defined contraception.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 1)">D) The historic presence of subclinical joint discomfort.</button>
+                </div>
+                <div class="quiz-feedback" id="q1-feedback"><strong>Correct!</strong> Valproate is highly teratogenic, specifically associated with severe neural tube defects (spina bifida). In a 34-year-old female, it requires stringent risk-benefit tracking and active, highly effective birth control.</div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="quiz-question">
+                <div class="quiz-text">2. What is the target therapeutic serum concentration range for Lithium Carbonate during the acute stabilization phase of severe mania?</div>
+                <div class="quiz-choices">
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 2)">A) 0.4 - 0.6 mEq/L</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, true, 2)">B) 0.8 - 1.2 mEq/L</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 2)">C) 1.5 - 2.0 mEq/L</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 2)">D) 2.5 - 3.0 mEq/L</button>
+                </div>
+                <div class="quiz-feedback" id="q2-feedback"><strong>Correct!</strong> Acute mania requires a higher target window of 0.8 to 1.2 mEq/L to secure clinical containment. Levels exceeding 1.5 mEq/L approach significant systemic toxicity thresholds.</div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="quiz-question">
+                <div class="quiz-text">3. Why was an atypical antipsychotic (like Olanzapine) preferred over Lithium monotherapy as the initial step in the emergency department setting?</div>
+                <div class="quiz-choices">
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 3)">A) Lithium is completely ineffective against grandiose structural delusions.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 3)">B) Antipsychotics carry a significantly lower risk of causing long-term weight gain profiles.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, true, 3)">C) Antipsychotics have a much faster onset of action to rapidly manage acute behavior and agitation.</button>
+                    <button class="choice-btn" onclick="checkAnswer(this, false, 3)">D) Lithium cannot be safely administered alongside standard benzodiazepine protocols.</button>
+                </div>
+                <div class="quiz-feedback" id="q3-feedback"><strong>Correct!</strong> Antipsychotics exert anti-agitation and neuroleptic effects within minutes to hours, whereas Lithium requires a multi-day titration curve to achieve stable serum levels and clinical response.</div>
+            </div>
+        </div>
+
+        <!-- 13. References -->
+        <div class="case-section">
+            <h2 class="section-title">Evidence-Based References</h2>
+            <ol class="ref-list">
+                <li>American Psychiatric Association. (2022). <em>Diagnostic and Statistical Manual of Mental Disorders (5th ed., Text Revision)</em>. Washington, DC: American Psychiatric Association.</li>
+                <li>Yatham, L. N., et al. (2018). Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder. <em>Bipolar Disorders</em>, 20(2), 78-121.</li>
+                <li>Suppes, T., et al. (2014). The International Society for Bipolar Disorders (ISBD) Task Force report on antidepressant use in bipolar disorders. <em>The American Journal of Psychiatry</em>, 171(14), 1012-1023.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Dr. Hamid Fazal's Lecture Dashboard. All Rights Reserved.</p>
+        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Clinical Reasoning & Evidence-Based Psychiatry Case Series.</p>
+    </footer>
+
+    <script>
+        function revealWorkup() {
+            document.getElementById('workupReveal').style.display = 'block';
+        }
+
+        function checkAnswer(button, isCorrect, questionNumber) {
+            const container = button.parentElement;
+            const buttons = container.querySelectorAll('.choice-btn');
+            
+            // Clear previous states
+            buttons.forEach(btn => {
+                btn.classList.remove('correct', 'incorrect');
+                btn.disabled = true;
+            });
+
+            if (isCorrect) {
+                button.classList.add('correct');
+            } else {
+                button.classList.add('incorrect');
+                // Find and highlight the correct one
+                buttons.forEach(btn => {
+                    if (btn.outerHTML.includes('true')) {
+                        btn.classList.add('correct');
+                    }
+                });
+            }
+
+            // Display Feedback text
+            document.getElementById(`q${questionNumber}-feedback`).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
+
